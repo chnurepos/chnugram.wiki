@@ -6,9 +6,9 @@
 
 | Name | Role |
 |------|------|
-| [Your Name] | Team Lead / Frontend |
-| [Name] | Backend |
-| [Name] | UI/UX / Documentation |
+| [Maxym Brenyk] | Team Lead / Backend |
+| [Oleksandr Kushnirchuk] | Frontend |
+| [Dmytro Eremiia] | UI/UX / Documentation |
 
 **Version:** 1.0 | **Status:** 🟡 In Progress | **Last updated:** [03.04.2026]
 
