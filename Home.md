@@ -7,8 +7,8 @@
 | Name | Role |
 |------|------|
 | Maxym Brenyk | Team Lead / Backend |
-| Oleksandr Kushnirchuk | Frontend |
-| Dmytro Eremiia | UI/UX / Documentation |
+| Oleksandr Kushnirchuk | Frontend, UI/UX |
+| Dmytro Eremiia | Documentation, Testing |
 
 **Version:** 1.0 | **Status:** 🟡 In Progress | **Last updated:** [03.04.2026]
 
