@@ -8,12 +8,12 @@ flowchart LR
     Teacher[Teacher]
 
     subgraph CHNUgram
-        UC1((Authenticate user))
-        UC2((View conversations))
-        UC3((Open chat))
+        UC1((Log in to the system))
+        UC2((View chat list))
+        UC3((Open conversation))
         UC4((Send message))
         UC5((Receive message))
-        UC6((View conversation history))
+        UC6((View chat history))
         UC7((Log out))
     end
 
