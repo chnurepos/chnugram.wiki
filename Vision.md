@@ -8,7 +8,7 @@ Communication between students and teachers is often scattered across different 
 
 ## 1.2 Solution
 
-CHNUgram is a web-based university messenger designed for communication between students and teachers, students and students, teachers and teachers of Chernivtsi National University. The system provides a simple and centralized platform for messaging in an academic environment. Users can log in, open chats, send and receive messages, and view conversation history in one place. The application is focused on удобній, fast, and structured communication within the university community.
+CHNUgram is a web-based university messenger designed for communication between students and teachers, students and students, teachers and teachers of Chernivtsi National University. The system provides a simple and centralized platform for messaging in an academic environment. Users can log in, open chats, send and receive messages, and view conversation history in one place. The application is focused on comfortable, fast, and structured communication within the university community.
 
 ---
 
