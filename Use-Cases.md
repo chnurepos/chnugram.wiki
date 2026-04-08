@@ -2,7 +2,7 @@
 
 ## 2.1 Diagram
 
-![Use Case Diagram](use-case-diagram.png)
+!(use-case-diagram.png)
 
 **Actors:**
 
