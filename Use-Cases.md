@@ -2,7 +2,7 @@
 
 ## 2.1 Diagram
 
-!(use-case-diagram.png)
+<img width="1403" height="1121" alt="chnugram-diagram" src="https://github.com/user-attachments/assets/10f1c13e-4cf0-44f2-8471-f635d44cdf78" />
 
 **Actors:**
 
